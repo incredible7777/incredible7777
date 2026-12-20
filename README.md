@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://incredible7777.github.io/My-PortFolio/"><strong>Portfolio ↗</strong></a> &nbsp; ✦ &nbsp;
   <a href="https://www.linkedin.com/in/atulya-pandey-8a440328b/"><strong>LinkedIn</strong></a> &nbsp; ✦ &nbsp;
-  <a href="mailto:atulyapandey1@gmail.com"><strong>atulyapnd7@gmail.com</strong></a>
+  <a href="mailto:atulyapandey1@gmail.com"><strong>atulyapandey1@gmail.com</strong></a>
 </p>
 
 ## Hey, I'm Atulya
