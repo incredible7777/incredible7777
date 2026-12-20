@@ -26,24 +26,18 @@ I like building things people can interact with. Sometimes that means making sur
 
 **Machine learning** &nbsp;·&nbsp; I compare classifiers on imbalanced data and train neural networks on customer behavior. I look at which cases a model misses and how the sampling strategy changes the results.
 
-<details>
-<summary><strong>Two results from my notebooks</strong></summary>
+### Notebook results
 
 | Experiment | Result |
 | --- | --- |
 | Compared six classifiers on imbalanced transaction data | The multilayer perceptron reached **0.984 ROC-AUC** and **0.930 F1** on a test split drawn after undersampling. |
 | Trained a neural network with dropout and early stopping | The model reached **85.35% accuracy** on 2,000 held-out customer records. |
 
-</details>
-
 ## My toolkit
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,cpp,js,ts,react,tailwind,nodejs,express,postgres,mongodb,redis,docker&amp;perline=6" width="340" alt="Python, C++, JavaScript, TypeScript, React, Tailwind CSS, Node.js, Express, PostgreSQL, MongoDB, Redis and Docker" />
 </p>
-
-<details>
-<summary><strong>Languages, libraries and tools</strong></summary>
 
 | Area | Tools |
 | --- | --- |
@@ -54,7 +48,14 @@ I like building things people can interact with. Sometimes that means making sur
 | AI and analytics | Gemini, scikit-learn, XGBoost, TensorFlow, Keras, PyTorch, pandas, NumPy, Power BI |
 | Development | Git, GitHub, VS Code, Jupyter, Postman |
 
-</details>
+## Certifications
+
+**Meta Full Stack Developer: Front-End & Back-End from Scratch**<br/>
+Meta · Professional Certificate on Coursera · 10 courses · December 19, 2026 · [Verify credential ↗](https://coursera.org/verify/professional-cert/61NDFPME9XZL)
+
+- **IBM** · Machine Learning with Python · Introduction to Deep Learning & Neural Networks with Keras
+- **Microsoft** · Preparing Data for Analysis with Excel · Data Analysis & Visualization with Power BI
+- **Rajasthan Centre of Advanced Technology** · Power BI — Dynamics of Data Analytics
 
 ## Competitive programming
 
@@ -66,17 +67,12 @@ I like building things people can interact with. Sometimes that means making sur
 
 I led event management and PR for **IIIT Kernel**, IIIT Kota’s alumni relations club, from September 2023 to May 2026. I organized **10+ alumni sessions** and brought students and graduates together for mentoring, webinars, and career conversations.
 
-<details>
-<summary><strong>Certifications</strong></summary>
+## GitHub activity
 
-- **IBM** · Machine Learning with Python · Introduction to Deep Learning & Neural Networks with Keras
-- **Microsoft** · Preparing Data for Analysis with Excel · Data Analysis & Visualization with Power BI
-- **Rajasthan Centre of Advanced Technology** · Power BI — Dynamics of Data Analytics
-
-</details>
-
-<details>
-<summary><strong>GitHub activity</strong></summary>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/incredible7777/incredible7777/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/incredible7777/incredible7777/output/github-contribution-grid-snake.svg" width="100%" alt="A purple snake traces my GitHub contributions over the past year" />
+</picture>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=incredible7777&amp;show_icons=true&amp;theme=radical&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;icon_color=8B5CF6&amp;text_color=C4B5FD" width="48%" alt="Atulya's GitHub contributions" />
@@ -84,8 +80,6 @@ I led event management and PR for **IIIT Kernel**, IIIT Kota’s alumni relation
   <br/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=incredible7777&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;text_color=C4B5FD" width="48%" alt="Most used languages in my public repositories" />
 </p>
-
-</details>
 
 ---
 
