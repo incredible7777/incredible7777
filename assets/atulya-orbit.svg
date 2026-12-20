@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="name description">
+  <title id="name">Atulya Pandey</title>
+  <desc id="description">Full-stack development, AI and machine learning. A violet ringed planet rises against a field of stars.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="320" rx="26"/></clipPath>
+    <radialGradient id="space" cx="80%" cy="46%" r="76%">
+      <stop stop-color="#483079"/><stop offset=".46" stop-color="#231839"/><stop offset="1" stop-color="#100e1c"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop offset=".32" stop-color="#ad73ff" stop-opacity=".95"/>
+      <stop offset=".57" stop-color="#8754fe" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#6432cf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="planet" cx=".71" cy=".8" r=".83">
+      <stop stop-color="#09091c"/><stop offset=".46" stop-color="#121026"/>
+      <stop offset=".65" stop-color="#281249"/><stop offset=".79" stop-color="#522699"/>
+      <stop offset=".91" stop-color="#9251ff"/><stop offset=".98" stop-color="#cea5ff"/>
+      <stop offset="1" stop-color="#f3dcff"/>
+    </radialGradient>
+    <radialGradient id="moon" cx=".22" cy=".19" r=".8">
+      <stop stop-color="#fff0de"/><stop offset=".4" stop-color="#e1a5ff"/>
+      <stop offset="1" stop-color="#5226ad"/>
+    </radialGradient>
+    <linearGradient id="dust">
+      <stop stop-color="#804bea" stop-opacity="0"/><stop offset=".23" stop-color="#bda1ff"/>
+      <stop offset=".47" stop-color="#fce4ff"/><stop offset=".71" stop-color="#ae6aff"/>
+      <stop offset="1" stop-color="#7942cf" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="nameInk">
+      <stop stop-color="#ffffff"/><stop offset="1" stop-color="#e1ceff"/>
+    </linearGradient>
+    <path id="spark" d="M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11" fill="#f7e5ff"/>
+    <g id="ring" fill="none" stroke="url(#dust)">
+      <ellipse rx="263" ry="54" stroke-width=".85" opacity=".56"/>
+      <ellipse rx="247" ry="49" stroke-width="1.2"/>
+      <ellipse rx="238" ry="46" stroke-width="4" opacity=".42"/>
+      <ellipse rx="233" ry="44" stroke-width="1.1"/>
+      <ellipse rx="219" ry="39" stroke-width="1" opacity=".58"/>
+    </g>
+    <clipPath id="front"><rect x="-270" width="540" height="65"/></clipPath>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .light { animation: glimmer 4s ease-in-out infinite alternate; }
+        .slow { animation-delay: -3s; }
+        @keyframes glimmer { from { opacity: .4; } to { opacity: 1; } }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#space)"/>
+    <g fill="#ede7ff">
+    <circle cx="1" cy="7" r="0.63" opacity="0.74"/>
+    <circle cx="1187" cy="319" r="0.56" opacity="0.14"/>
+    <circle cx="76" cy="17" r="0.66" opacity="0.26"/>
+    <circle cx="1011" cy="236" r="0.46" opacity="0.55"/>
+    <circle cx="1137" cy="17" r="0.64" opacity="0.25"/>
+    <circle cx="235" cy="28" r="0.85" opacity="0.48"/>
+    <circle cx="1110" cy="61" r="0.73" opacity="0.56"/>
+    <circle cx="1190" cy="20" r="0.89" opacity="0.44"/>
+    <circle cx="1147" cy="161" r="1.10" opacity="0.84"/>
+    <circle cx="806" cy="201" r="0.98" opacity="0.18"/>
+    <circle cx="1013" cy="195" r="0.35" opacity="0.29"/>
+    <circle cx="310" cy="307" r="0.65" opacity="0.29"/>
+    <circle cx="263" cy="260" r="0.80" opacity="0.84"/>
+    <circle cx="1125" cy="38" r="0.91" opacity="0.65"/>
+    <circle cx="1012" cy="33" r="0.72" opacity="0.59"/>
+    <circle cx="1152" cy="62" r="0.70" opacity="0.59"/>
+    <circle cx="1097" cy="276" r="0.46" opacity="0.51"/>
+    <circle cx="493" cy="56" r="0.38" opacity="0.37"/>
+    <circle cx="1140" cy="79" r="1.13" opacity="0.41"/>
+    <circle cx="1111" cy="235" r="1.29" opacity="0.84"/>
+    <circle cx="1179" cy="288" r="0.57" opacity="0.35"/>
+    <circle cx="1076" cy="291" r="0.74" opacity="0.22"/>
+    <circle cx="1116" cy="169" r="0.40" opacity="0.35"/>
+    <circle cx="1061" cy="165" r="1.35" opacity="0.16"/>
+    <circle cx="725" cy="115" r="1.18" opacity="0.25"/>
+    <circle cx="1098" cy="278" r="0.58" opacity="0.59"/>
+    <circle cx="818" cy="78" r="0.60" opacity="0.76"/>
+    <circle cx="939" cy="161" r="0.63" opacity="0.38"/>
+    <circle cx="715" cy="110" r="1.12" opacity="0.23"/>
+    <circle cx="533" cy="270" r="1.10" opacity="0.78"/>
+    <circle cx="855" cy="0" r="0.54" opacity="0.42"/>
+    <circle cx="650" cy="296" r="0.69" opacity="0.62"/>
+    <circle cx="885" cy="67" r="0.49" opacity="0.30"/>
+    <circle cx="197" cy="7" r="1.31" opacity="0.34"/>
+    <circle cx="403" cy="270" r="1.18" opacity="0.52"/>
+    <circle cx="967" cy="68" r="1.34" opacity="0.38"/>
+    <circle cx="753" cy="71" r="0.92" opacity="0.18"/>
+    <circle cx="803" cy="163" r="0.44" opacity="0.41"/>
+    <circle cx="1062" cy="309" r="1.07" opacity="0.60"/>
+    <circle cx="321" cy="300" r="0.68" opacity="0.37"/>
+    <circle cx="305" cy="2" r="0.67" opacity="0.38"/>
+    <circle cx="226" cy="315" r="0.51" opacity="0.29"/>
+    <circle cx="749" cy="204" r="0.76" opacity="0.48"/>
+    <circle cx="12" cy="29" r="0.44" opacity="0.84"/>
+    <circle cx="107" cy="14" r="0.86" opacity="0.71"/>
+    <circle cx="738" cy="197" r="0.51" opacity="0.80"/>
+    <circle cx="570" cy="298" r="0.92" opacity="0.85"/>
+    <circle cx="751" cy="298" r="0.63" opacity="0.19"/>
+    <circle cx="837" cy="174" r="0.64" opacity="0.22"/>
+    <circle cx="919" cy="78" r="0.35" opacity="0.51"/>
+    <circle cx="32" cy="313" r="1.16" opacity="0.17"/>
+    <circle cx="98" cy="39" r="1.30" opacity="0.60"/>
+    <circle cx="873" cy="73" r="0.61" opacity="0.31"/>
+    <circle cx="1144" cy="63" r="0.82" opacity="0.32"/>
+    <circle cx="535" cy="260" r="0.53" opacity="0.78"/>
+    <circle cx="993" cy="292" r="0.54" opacity="0.42"/>
+    <circle cx="1052" cy="210" r="0.70" opacity="0.54"/>
+    <circle cx="833" cy="175" r="0.47" opacity="0.31"/>
+    <circle cx="4" cy="296" r="0.35" opacity="0.83"/>
+    <circle cx="424" cy="283" r="0.51" opacity="0.25"/>
+    <circle cx="869" cy="250" r="0.91" opacity="0.83"/>
+    <circle cx="1053" cy="28" r="0.58" opacity="0.20"/>
+    <circle cx="1063" cy="177" r="0.38" opacity="0.36"/>
+    <circle cx="717" cy="48" r="0.60" opacity="0.75"/>
+    <circle cx="1173" cy="8" r="0.57" opacity="0.66"/>
+    <circle cx="1012" cy="71" r="0.39" opacity="0.24"/>
+    <circle cx="786" cy="252" r="0.35" opacity="0.60"/>
+    <circle cx="491" cy="262" r="0.93" opacity="0.45"/>
+    <circle cx="139" cy="257" r="0.35" opacity="0.20"/>
+    <circle cx="1019" cy="194" r="0.35" opacity="0.84"/>
+    <circle cx="964" cy="33" r="0.40" opacity="0.59"/>
+    <circle cx="727" cy="15" r="0.69" opacity="0.20"/>
+    <circle cx="985" cy="238" r="0.64" opacity="0.79"/>
+    <circle cx="963" cy="200" r="0.36" opacity="0.46"/>
+    <circle cx="1131" cy="8" r="0.35" opacity="0.75"/>
+    <circle cx="1167" cy="262" r="1.01" opacity="0.85"/>
+    <circle cx="1008" cy="99" r="0.44" opacity="0.34"/>
+    <circle cx="1092" cy="304" r="0.47" opacity="0.68"/>
+    <circle cx="948" cy="278" r="0.36" opacity="0.16"/>
+    <circle cx="1020" cy="282" r="0.44" opacity="0.27"/>
+    <circle cx="956" cy="128" r="0.99" opacity="0.83"/>
+    <circle cx="1195" cy="158" r="0.43" opacity="0.30"/>
+    <circle cx="812" cy="306" r="0.38" opacity="0.64"/>
+    <circle cx="1119" cy="147" r="0.77" opacity="0.31"/>
+    <circle cx="363" cy="50" r="0.46" opacity="0.41"/>
+    <circle cx="1049" cy="65" r="0.45" opacity="0.30"/>
+    <circle cx="358" cy="7" r="0.90" opacity="0.20"/>
+    <circle cx="1123" cy="76" r="0.35" opacity="0.48"/>
+    <circle cx="1051" cy="251" r="0.48" opacity="0.71"/>
+    <circle cx="157" cy="43" r="0.41" opacity="0.32"/>
+    <circle cx="891" cy="225" r="1.20" opacity="0.73"/>
+    </g>
+    <g transform="translate(950 156)" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <circle r="244" fill="url(#halo)"/>
+      <g transform="rotate(-20)">
+        <g fill="none" stroke="#cfc2ff" stroke-opacity=".2">
+          <ellipse rx="383" ry="107"/>
+          <ellipse rx="368" ry="96" stroke-dasharray="2 7"/>
+          <ellipse rx="320" ry="76" stroke-opacity=".32"/>
+        </g>
+        <use xlink:href="#ring"/>
+      </g>
+      <circle r="114" fill="url(#planet)" stroke="#cc9cfa" stroke-opacity=".54"/>
+      <g transform="rotate(-20)" clip-path="url(#front)">
+        <use xlink:href="#ring"/>
+      </g>
+      <circle cx="-184" cy="145" r="11" fill="url(#moon)"/>
+      <circle cx="166" cy="-125" r="5" fill="#eedbff"/>
+      <use xlink:href="#spark" transform="translate(-211 -67) scale(.78)" class="light"/>
+      <use xlink:href="#spark" transform="translate(162 64) scale(1.08)" class="light slow"/>
+      <use xlink:href="#spark" transform="translate(-276 2) scale(.5)"/>
+      <use xlink:href="#spark" transform="translate(72 123) scale(.6)"/>
+    </g>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <g transform="translate(68 82)" fill="none" stroke="#b892ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M0-8 9 0 0 8M15 8H28"/>
+      </g>
+      <text x="112" y="89" font-family="Consolas, monospace" font-size="21" letter-spacing="1.8" fill="#c8acff">@incredible7777</text>
+      <text x="61" y="190" font-size="88" font-weight="700" letter-spacing="-4" fill="url(#nameInk)">Atulya Pandey</text>
+      <text x="68" y="248" font-size="25" fill="#d6cfe7">Full-stack development  ·  AI &amp; machine learning</text>
+    </g>
+  </g>
+</svg>

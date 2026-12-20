@@ -1,76 +1,60 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f0c29,50:302b63,100:24243e&amp;height=220&amp;section=header&amp;text=Atulya%20Pandey&amp;fontSize=60&amp;fontColor=D8B4FE&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=Full-stack%20engineering%20%C2%B7%20Applied%20AI%20%C2%B7%20Machine%20learning&amp;descAlignY=57&amp;descSize=19" width="100%" alt="Atulya Pandey · Full-stack engineering, applied AI and machine learning" />
+<p align="center">
+  <img src="./assets/atulya-orbit.svg" width="100%" alt="Atulya Pandey · Full-stack development, AI and machine learning" />
+</p>
 
-  <p>
-    <strong>Final-year B.Tech, Computer Science &amp; Engineering · IIIT Kota</strong><br/>
-    Rajasthan, India &nbsp;·&nbsp; CGPA 8.24
-  </p>
-  <p>
-    <a href="https://incredible7777.github.io/My-PortFolio/"><strong>Portfolio ↗</strong></a> &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/atulya-pandey-8a440328b/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-    <a href="mailto:atulyapnd7@gmail.com"><strong>atulyapnd7@gmail.com</strong></a>
-  </p>
-</div>
+<p align="center">
+  <a href="https://incredible7777.github.io/My-PortFolio/"><strong>Portfolio ↗</strong></a> &nbsp; ✦ &nbsp;
+  <a href="https://www.linkedin.com/in/atulya-pandey-8a440328b/"><strong>LinkedIn</strong></a> &nbsp; ✦ &nbsp;
+  <a href="mailto:atulyapnd7@gmail.com"><strong>atulyapnd7@gmail.com</strong></a>
+</p>
 
-## Hi, I'm Atulya
+## Hey, I'm Atulya
 
-I build web apps and machine learning models. I'm especially interested in search, from finding the final decision in a chat to tracing a rule back to a scanned document.
+**IIIT Kota** &nbsp;·&nbsp; Final-year B.Tech in Computer Science & Engineering &nbsp;·&nbsp; 8.24 CGPA &nbsp;·&nbsp; Rajasthan, India
 
-I'm open to **software engineering internships**, **full-stack roles**, and **data or ML analyst positions**.
+I like building things people can interact with. Sometimes that means making sure a message arrives tomorrow even if you close the tab tonight. Sometimes it means getting a moon to orbit just right in a browser.
 
-## Selected projects
+**Open to** software engineering internships, full-stack roles, and data or ML analyst positions.
 
-### [Arthur](https://github.com/incredible7777/Arthur-The-Chat-App) &nbsp;·&nbsp; [Try the chat ↗](https://arthur-the-chat-app.vercel.app/)
+## What I work on
 
-In this real-time messenger, you can ask *“What time did we settle on?”* Arthur retrieves relevant messages and puts them in chronological order so Gemini can distinguish a suggestion from a correction. You can also schedule a message or file up to **30 days** ahead and close the tab while the server handles delivery.
+**Real-time systems** &nbsp;·&nbsp; I build messaging and account APIs, track presence across tabs, and use background jobs to deliver scheduled messages. I care about what happens when someone goes offline mid-conversation.
 
-`React` `Node.js` `Socket.IO` `MongoDB` `Redis` `BullMQ` `Upstash Vector` `Gemini`
+**Search and applied AI** &nbsp;·&nbsp; I combine keyword and vector search to answer questions about conversations and scanned documents. The interesting part is sorting out corrections, checking dates, and showing the passage that supports an answer.
 
-### [Project Document Assistant](https://github.com/incredible7777/Project-Document-Assistant-RAG-)
+**Web and 3D** &nbsp;·&nbsp; I've built storefronts with custom orders, payments, and PDF invoices. I also experiment with state management, API-driven tools, responsive layouts, and interactive scenes in Three.js.
 
-Which version of a contract clause applied in March? I built a retrieval-augmented generation (RAG) app that searches **25 sample highway construction PDFs**, checks when amendments took effect, and highlights the source passage. PostgreSQL filters documents by access rights before retrieval.
-
-`React` `Express` `PostgreSQL` `pgvector` `OCR` `Gemini` `Docker`
-
-### [BakeHaven](https://github.com/incredible7777/BakeHaven) &nbsp;·&nbsp; [Visit the bakery ↗](https://bake-haven.vercel.app/)
-
-Customers can personalize a cake, choose a delivery slot, and pay through Razorpay or on delivery. I separated the active cart from confirmed orders so customers can start a new order and still download an itemized PDF invoice for a previous one.
-
-`React` `Redux Toolkit` `Tailwind CSS` `Express` `MongoDB` `Razorpay`
-
-### [Darwix AI](https://github.com/incredible7777/Darwix-Ai)
-
-I prototyped voice assistants for insurance and lending calls in Taglish and Bahasa Indonesia. The system looks up policy details, cites its sources, and hands unsupported questions to a human. A simulated call stream lets me test when to prompt an agent and when to suppress a repeated alert.
-
-`Python` `React` `Express` `Hybrid search` `Server-sent events`
-
-## Machine learning
-
-| Notebook | Experiment | Recorded result |
-| --- | --- | --- |
-| [Credit card fraud detection](https://github.com/incredible7777/Credit-Card-Fraud-Detection/blob/main/Credit%20Card%20Fraud%20Detection%20Using%20Neural%20Networks.ipynb) | Compared six classifiers, including XGBoost, random forest, and two neural networks. | The scikit-learn multilayer perceptron scored **0.984 ROC-AUC** and **0.930 F1** on a test split drawn after undersampling. |
-| [Customer churn](https://github.com/incredible7777/Churn_Modelling/blob/main/Churn_Modelling.ipynb) | Trained a Keras network on bank customer data using dropout and early stopping. | **85.35% accuracy** on 2,000 held-out records from a 10,000-customer dataset. |
+**Machine learning** &nbsp;·&nbsp; I compare classifiers on imbalanced data and train neural networks on customer behavior. I look at which cases a model misses and how the sampling strategy changes the results.
 
 <details>
-<summary><strong>More projects and experiments</strong></summary>
+<summary><strong>Two results from my notebooks</strong></summary>
 
-- **Interactive 3D** · [Explore the solar system](https://incredible7777.github.io/Solar-System/) with orbital paths, moons, and landmark labels. [Three.js source](https://github.com/incredible7777/Solar-System)
-- **Backend** · [vidTube account and channel API](https://github.com/incredible7777/vidTube) · [MongoDB schema examples](https://github.com/incredible7777/Schemas) · [Jokes](https://github.com/incredible7777/Jokes)
-- **React state** · [Context](https://github.com/incredible7777/minicontext) · [Theme switcher](https://github.com/incredible7777/Theme-changer) · [Todo with Context](https://github.com/incredible7777/TodoContext) · [Todo with Redux Toolkit](https://github.com/incredible7777/TodoRedux)
-- **Web apps** · [Currency converter](https://github.com/incredible7777/Currency-converter-2.0) · [TravelHUB](https://github.com/incredible7777/TravelHUB) · [Portfolio](https://github.com/incredible7777/My-PortFolio) · [JavaScript to-do list](https://github.com/incredible7777/To-do)
-- **Earlier work** · [Bakery Web](https://github.com/incredible7777/Bakery-Web) · [Let's Chat](https://github.com/incredible7777/Chat-App)
+| Experiment | Result |
+| --- | --- |
+| Compared six classifiers on imbalanced transaction data | The multilayer perceptron reached **0.984 ROC-AUC** and **0.930 F1** on a test split drawn after undersampling. |
+| Trained a neural network with dropout and early stopping | The model reached **85.35% accuracy** on 2,000 held-out customer records. |
 
 </details>
 
-## Tools I use
+## My toolkit
 
-| Area | Stack |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,cpp,js,ts,react,tailwind,nodejs,express,postgres,mongodb,redis,docker&amp;perline=6" width="340" alt="Python, C++, JavaScript, TypeScript, React, Tailwind CSS, Node.js, Express, PostgreSQL, MongoDB, Redis and Docker" />
+</p>
+
+<details>
+<summary><strong>Languages, libraries and tools</strong></summary>
+
+| Area | Tools |
 | --- | --- |
 | Languages | Python, C++, JavaScript, TypeScript, SQL, HTML, CSS |
-| Web | React, Redux Toolkit, Tailwind CSS, Node.js, Express, Socket.IO |
-| Data and infrastructure | PostgreSQL, pgvector, MySQL, MongoDB, Redis, BullMQ, Docker |
-| Machine learning and analytics | scikit-learn, XGBoost, TensorFlow, Keras, PyTorch, pandas, NumPy, Power BI |
+| Frontend | React, Redux Toolkit, Tailwind CSS, Three.js |
+| Backend | Node.js, Express, Socket.IO, Redis, BullMQ, Docker |
+| Data and search | PostgreSQL, pgvector, MySQL, MongoDB, Upstash Vector |
+| AI and analytics | Gemini, scikit-learn, XGBoost, TensorFlow, Keras, PyTorch, pandas, NumPy, Power BI |
 | Development | Git, GitHub, VS Code, Jupyter, Postman |
+
+</details>
 
 ## Competitive programming
 
@@ -78,11 +62,9 @@ I prototyped voice assistants for insurance and lending calls in Taglish and Bah
 | :---: | :---: | :---: |
 | **Knight** · 1889 peak | **Pupil** · 1320 peak | **2★** · 1469 peak |
 
-## Beyond code
+## Beyond the keyboard
 
-**Event Management & PR Lead · IIIT Kernel, IIIT Kota’s alumni relations club** &nbsp;·&nbsp; Sep 2023 – May 2026
-
-I organized **10+ alumni sessions**, including mentorship events, webinars, and career talks. I also led student outreach and shared feedback with the club to help plan future sessions.
+I led event management and PR for **IIIT Kernel**, IIIT Kota’s alumni relations club, from September 2023 to May 2026. I organized **10+ alumni sessions** and brought students and graduates together for mentoring, webinars, and career conversations.
 
 <details>
 <summary><strong>Certifications</strong></summary>
@@ -108,7 +90,6 @@ I organized **10+ alumni sessions**, including mentorship events, webinars, and 
 ---
 
 <p align="center">
-  <a href="https://incredible7777.github.io/My-PortFolio/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/atulya-pandey-8a440328b/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:atulyapnd7@gmail.com">Get in touch</a>
+  <strong>Working on something in real-time systems, search, or ML?</strong><br/>
+  <a href="mailto:atulyapnd7@gmail.com">Let's talk ↗</a>
 </p>
